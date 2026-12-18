@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 96" width="960" height="192" role="img" aria-label="SamplePlanner">
+  <title>SamplePlanner</title>
+  <g transform="translate(8, 12)"><rect x="4" y="6" width="64" height="60" rx="10" fill="#0F4C81"/><path d="M12 52 Q24 52 30 34 Q36 16 42 34 Q48 52 60 52" fill="none" stroke="#14B8A6" stroke-width="4.5" stroke-linecap="round"/><line x1="36" y1="18" x2="36" y2="54" stroke="#FDE68A" stroke-width="2.5" stroke-dasharray="4 3"/></g>
+  <text x="98" y="58" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.0">
+    <tspan fill="#0F4C81">Sample</tspan><tspan fill="#14B8A6">Planner</tspan>
+  </text>
+  <text x="100" y="80" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2" fill="#5A6B7C">STATISTICAL POWER & SAMPLE SIZE FOR INTERVENTIONS</text>
+</svg>
